@@ -57,18 +57,10 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define Output5_Pin GPIO_PIN_13
-#define Output5_GPIO_Port GPIOC
-#define Output4_Pin GPIO_PIN_14
-#define Output4_GPIO_Port GPIOC
-#define Output3_Pin GPIO_PIN_15
-#define Output3_GPIO_Port GPIOC
-#define SPI_CS_Pin GPIO_PIN_4
+#define UserLED_Pin GPIO_PIN_2
+#define UserLED_GPIO_Port GPIOB
+#define SPI_CS_Pin GPIO_PIN_15
 #define SPI_CS_GPIO_Port GPIOA
-#define Output1_Pin GPIO_PIN_8
-#define Output1_GPIO_Port GPIOB
-#define Output2_Pin GPIO_PIN_9
-#define Output2_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
